@@ -33,7 +33,7 @@
 
 #### Things I have done: 
 
-500+ contributions in last year on github.  
+500+ contributions last year on github.  
 
 Made a movie recommendation system from scratch in python as Final year project. We implemented User based CF, Item Based CF and [Reverse CF](http://www.sciencedirect.com/science/article/pii/S0957417415000068) 
 
