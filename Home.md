@@ -3,8 +3,7 @@
 
 ### `alafazam(_at_)gmail.com`
 
-	21, 5 Cross, 38 Main BTM Stage 2, Bengaluru Karnataka India
-	+919968193201`
+	Bengaluru Karnataka India
 
 #### Education
 	2016 Passout  
