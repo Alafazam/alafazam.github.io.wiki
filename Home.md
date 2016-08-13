@@ -2,8 +2,7 @@
 *Software Development Engineer* 
 
 ### `alafazam(_at_)gmail.com`
-
-	Bengaluru Karnataka India
+	Bengaluru
 
 #### Education
 	2016 Passout  
